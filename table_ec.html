@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise</title>
+    <style>
+    #time_table{
+        border-collapse:collapse;
+        border-color: rgb(212, 41, 41);
+    }
+    #time_table, th td {
+        margin: auto;
+        width: 50%;
+        height: 100px;
+    }
+    .heading {
+        font-size: 30px;
+        font-style: italic;
+        text-align: center;
+        color: rgb(246, 7, 7)
+    }
+    .day_and_time{
+        background-color:rgb(180, 178, 178);
+        text-align: center;
+    }
+    .wtd{
+        background-color:skyblue ;
+        text-align: center;
+    }
+    .active_directory{
+        background-color: rgb(235, 235, 166);
+        text-align: center;
+    }
+    .linux{
+        background-color:rgb(147, 243, 147);
+        text-align: center;
+    }
+    .python{
+        background-color:rgb(201, 82, 82);
+        text-align: center;
+    }
+    </style>
+</head>
+<body>
+    <div class="heading">Time Table</div>
+    <br>
+    <div>
+    <table border="2" id="time_table">
+    <tr class="day_and_time"><b>
+        <th>Days/Time</th>
+        <th>08:00-10:00</th>
+        <th>10:00-12:00</th>
+        <th>13:00-15:00</th>
+        <th>15:00-17:00</th>
+        </b>
+    </tr>
+    <tr>
+        <td class="day_and_time"><b>Monday</b></td>
+        <td class="wtd">WTD</td>
+        <td rowspan="5" class="active_directory">Active Directory</td>
+        <td colspan="2" rowspan="2" class="python">Python</td>
+    </tr>
+    <tr>
+        <td class="day_and_time"><b>Tuesday</b></td>
+        <td class="linux">linux</td>
+    </tr>
+    <tr>
+        <td class="day_and_time"><b>Wednesday</b></td>
+        <td class="python">Python</td>
+        <td class="wtd">WTD</td>
+        <td class="linux">linux</td>  
+    </tr>
+    <tr>
+        <td class="day_and_time"><b>Thursda</b></Thursda>y</td>
+        <td rowspan="2" class="wtd">WTD</td>
+        <td colspan="2" class="linux">linux</td>
+    </tr>
+    <tr>
+        <td class="day_and_time"><b>Friday</b></td>
+        <td class="wtd">WTD</td>
+        <td class="linux">linux</td>
+    </tr>
+    </table> 
+    </div> 
+</body>
+</html>

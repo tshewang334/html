@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form_ex</title>
+    <style>
+        .required::after{
+
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <form action="">
+            <div>
+                <fieldset>
+                    <legend>Login</legend>
+                        <div>
+                            <label for="username" class="required">Username*</label>
+                        </div>
+                        <div>
+                            <input type="text" id="username">
+                        </div>
+                        <div>
+                            <label for="password" class="required">Password*</label>
+                        </div>
+                        <div>
+                            <input type="text" id="password">
+                        </div>
+                </fieldset> 
+            </div>  
+            <div>
+                <br>
+                <fieldset>
+                    <legend>Gender*</legend>
+                    <input type="Radio" id="M" name="gender"  value="Male" >
+                    <label for="M" class="required">Male</label>
+                    <input type="Radio" id="F" name="gender" value="Female">
+                    <label for="F">Female</label>
+                </fieldset> 
+            </div>
+            <div>
+                <br>
+                <fieldset>
+                    <legend>Programming Skills</legend> 
+                    <input type="checkbox" id="java" name="J" value="Java">
+                    <label for="J">Java</label>
+                    <input type="checkbox" id="C++" name="J" value="C++">
+                    <label for="C++">C++</label>
+                    <input type="checkbox" id="C#" name="J" value="C#">
+                    <label for="C#">C#</label>
+                </fieldset>
+            </div>
+            <div>
+                <br>
+                <fieldset>
+                    <legend>Fruits</legend>
+                    <label for="fru">Choose Your Fruit:</label>
+                    <select name="fru" id="fru">
+                        <option value="B">Banana</option>
+                        <option value="A">Apple</option>
+                        <option value="P">Peach</option>
+                        <option value="M">Mango</option>
+                    </select>
+                </fieldset>
+            </div>
+            <div>
+                <br>
+                <textarea rows="5" placegolder="Enter your comment here" name="textbox" id="box" cols="167"></textarea>
+            </div>
+            <div>
+                <br>
+                <input type="Reset" value="SEND">
+                <input type="Reset" value="RESET">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
